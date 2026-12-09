@@ -1,0 +1,80 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+h1 {
+  text-align: center;
+}
+
+p {
+  color: rgb(77, 71, 71);
+}
+
+main {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+}
+
+section {
+  margin-top: 25px;
+}
+
+h2 {
+  color: #334455;
+  border-bottom: 2px solid #334455;
+  padding-bottom: 4px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  border: 1px solid #334455;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: #334455;
+  color: #fff;
+}
+
+.button {
+  display: inline-block;
+  background-color: green;
+  color: #fff;
+  text-decoration: none;
+  padding: 5px 15px;
+}
+
+#top-menu-bar {
+  text-align: center;
+  background-color: #334455;
+  color: #fff;
+  padding: 10px 0;
+}
+
+#top-menu-bar li {
+  display: inline;
+  margin: 0;
+  padding: 0;
+}
+/* text decoration none, nu imi pune acea linie sub link */
+#top-menu-bar a {
+  text-decoration: none;
+  padding: 0 15px 0 15px;
+  color: #fff;
+}
+/* sa nu apara mov la linkurile deja accesate */
+#top-menu-bar a:visited {
+  color: #fff;
+}
+/* cand sunt cu mouse pe ele */
+#top-menu-bar a:hover {
+  color: #334455;
+  background: #fff;
+}
